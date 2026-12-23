@@ -1,0 +1,92 @@
+{
+  "42": {
+    "inner": {
+      "engine_cc": 1600.0,
+      "kilometers": 76000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "C180",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    },
+    "final": {
+      "engine_cc": 1600.0,
+      "kilometers": 76000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "Lanos",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    }
+  },
+  "137": {
+    "inner": {
+      "engine_cc": 1600.0,
+      "kilometers": 79000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "C180",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    },
+    "final": {
+      "engine_cc": 1600.0,
+      "kilometers": 74000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "Lanos",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    }
+  },
+  "2026": {
+    "inner": {
+      "engine_cc": 1600.0,
+      "kilometers": 74000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "E200",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    },
+    "final": {
+      "engine_cc": 1600.0,
+      "kilometers": 73000.0,
+      "modes": {
+        "brand": "Mercedes-Benz",
+        "model": "C180",
+        "transmission": "Automatic",
+        "fuel_type": "Benzine",
+        "condition": "Used",
+        "body_type": "Sedan",
+        "color": "Black",
+        "payment_options": "Cash"
+      }
+    }
+  }
+}

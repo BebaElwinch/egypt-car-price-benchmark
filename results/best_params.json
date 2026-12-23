@@ -1,0 +1,84 @@
+{
+  "15": {
+    "trials": 15,
+    "trial_number": 7,
+    "validation_log_rmse": 0.34195205712228793,
+    "search_s": 8.358306094,
+    "best_params": {
+      "learning_rate": 0.08513054287953295,
+      "depth": 5,
+      "l2_leaf_reg": 3.2697374820829905,
+      "random_strength": 3.452741829909569,
+      "bagging_temperature": 0.4401524937396013
+    },
+    "fixed_params": {
+      "bootstrap_type": "Bayesian"
+    },
+    "final_rounds": 1140,
+    "final_params": {
+      "iterations": 1140,
+      "learning_rate": 0.08513054287953295,
+      "depth": 5,
+      "l2_leaf_reg": 3.2697374820829905,
+      "loss_function": "RMSE",
+      "thread_count": 4,
+      "random_seed": 42,
+      "verbose": false,
+      "random_strength": 3.452741829909569,
+      "bagging_temperature": 0.4401524937396013,
+      "allow_writing_files": false,
+      "bootstrap_type": "Bayesian",
+      "cat_features": [
+        "brand",
+        "model",
+        "transmission",
+        "fuel_type",
+        "condition",
+        "body_type",
+        "color",
+        "payment_options"
+      ]
+    }
+  },
+  "30": {
+    "trials": 30,
+    "trial_number": 19,
+    "validation_log_rmse": 0.32634556305016943,
+    "search_s": 32.39553490099934,
+    "best_params": {
+      "learning_rate": 0.13490480028230106,
+      "depth": 7,
+      "l2_leaf_reg": 1.4436947711151147,
+      "random_strength": 3.766163613471639,
+      "bagging_temperature": 0.5923845004915261
+    },
+    "fixed_params": {
+      "bootstrap_type": "Bayesian"
+    },
+    "final_rounds": 367,
+    "final_params": {
+      "iterations": 367,
+      "learning_rate": 0.13490480028230106,
+      "depth": 7,
+      "l2_leaf_reg": 1.4436947711151147,
+      "loss_function": "RMSE",
+      "thread_count": 4,
+      "random_seed": 42,
+      "verbose": false,
+      "random_strength": 3.766163613471639,
+      "bagging_temperature": 0.5923845004915261,
+      "allow_writing_files": false,
+      "bootstrap_type": "Bayesian",
+      "cat_features": [
+        "brand",
+        "model",
+        "transmission",
+        "fuel_type",
+        "condition",
+        "body_type",
+        "color",
+        "payment_options"
+      ]
+    }
+  }
+}

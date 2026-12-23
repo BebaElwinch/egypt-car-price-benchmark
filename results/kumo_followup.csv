@@ -1,0 +1,9 @@
+model,repeat,batch_seconds,rows,max_difference,phase
+Kumo Medium,0,76.13411674100007,828,0.0,warm-up
+Kumo Medium,1,82.61722380399999,828,0.0,timed
+Kumo Medium,2,81.182135109,828,0.0,timed
+Kumo Medium,3,69.63811567099992,828,0.0,timed
+Kumo Large,0,102.37579847999996,828,0.0,warm-up
+Kumo Large,1,101.13404378900009,828,0.0,timed
+Kumo Large,2,108.0752390099999,828,0.0,timed
+Kumo Large,3,112.88469452599998,828,0.0,timed
