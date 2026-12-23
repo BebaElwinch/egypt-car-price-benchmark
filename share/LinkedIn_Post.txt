@@ -1,0 +1,33 @@
+NVIDIA Kumo Large cut my average error on car prices by 40.3% compared with my best XGBoost model.
+
+So why would I still use XGBoost?
+
+I scraped 4,116 car listings from Dubizzle Egypt. After removing 12 duplicates, I kept 4,104 listings, including 896 with missing payment details.
+
+I gave Kumo 3,276 listings with asking prices. Because it was pretrained, it could use them as examples without any extra training.
+
+I tested 15 model configurations on the remaining 828 cars. Here’s the average error per car for four of them.
+
+• Kumo Large — EGP 171,378
+• TabPFN-3 — EGP 215,447
+• XGBoost (ordinal encoding) — EGP 287,057
+• CatBoost — EGP 325,661
+
+XGBoost had one big advantage. It could price all 828 cars again in milliseconds.
+
+• XGBoost — 3.9 milliseconds
+• Kumo Large — 108 seconds
+
+These are median times on an AMD EPYC 9V74 CPU using 4 threads. Kumo could run faster on a GPU.
+
+For a nightly pricing report, I’d happily wait two minutes for Kumo’s lower error.
+
+For a live “What’s my car worth?” button, I’d test XGBoost first and measure how fast it can price a single car.
+
+Which model would you put behind that button?
+
+Notebook, code and charts on GitHub
+
+https://lnkd.in/dsMY8Qin
+
+#MachineLearning #TabularAI #NVIDIA #XGBoost #DataScience
